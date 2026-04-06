@@ -1,0 +1,10 @@
+# Binaries
+/go-honeypot
+/honeypot_server
+
+# Logs
+/*.log
+
+# IDEs
+.vscode/
+.idea/

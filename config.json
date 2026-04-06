@@ -1,0 +1,5 @@
+{
+  "ports": [80, 443, 22, 8080],
+  "log_file": "honeypot.log",
+  "read_timeout_secs": 5
+}
